@@ -6,7 +6,7 @@ def ping():
     send_email("Exception on update")
     return "pong"
 
-
+# comment git hub test
 def send_email(message):
     email_args = {
 		"recipients": ["nsplvngplym@gmail.com"],
